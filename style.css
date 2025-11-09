@@ -1,0 +1,306 @@
+* {
+margin: 0;
+}
+
+:root{ --bg-color: #140000;
+       --text-color: whitesmoke;}
+
+body {
+background-color: #140000;
+color: var(--text-color);
+}
+
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+color: #9B0000;
+font-size: 45px;
+padding: 10px;
+border-bottom:  #9B0000 1px solid;
+}
+
+header>a{
+white-space: nowrap;
+}
+
+#header1 {
+display: flex;
+padding-top: .3%;
+margin-left: 1%;
+}
+
+#header1>p:first-of-type{
+font-family: "Libre Barcode 128";
+padding-top: 7px;
+font-size: 65px;
+}
+
+#header1>p:last-of-type{
+font-family: amiko;
+padding-left: 12px;
+}
+
+ul {
+color: #9B0000;
+font-size: 25px;
+display: flex;
+padding: 0;
+margin: 0px 30px;
+}
+
+#header2{
+display: flex;
+justify-content: center;
+padding-right: 50px;
+}
+
+#header2>ul
+{font-family: amiko;}
+
+a {
+text-decoration: none;
+color: #9B0000;
+}
+
+#header3 {display: flex;
+justify-content: center;
+padding-right: 20px;}
+
+#curriculo {
+border-radius: 2px;
+background-color: transparent;
+border: 2px solid #9B0000;
+color: #9B0000;
+font-size: 16px;
+width: 250px;
+height: 40px;
+display: flex;
+justify-content: end;
+align-items: center;
+gap: 40px;
+}
+
+#curriculo p {text-align: center;}
+
+#curriculo svg{
+width: 30px;
+height: 30px;
+fill: #9B0000;
+}
+
+section{
+display: flex;
+justify-content: center;
+padding: 5% 1%;
+}
+
+section>div{
+width: 70%;
+display: flex;
+justify-content: center;
+gap: 50px;
+}
+
+.texto{
+display: flex;
+flex-direction: column;
+gap: 30px;
+}
+
+.imagem img{
+width: 500px;
+height: 500px;
+}
+
+.Ola{
+font-size: 100px;
+color: white;
+border-bottom: #9B0000 2px solid;
+font-family: 'Anek Latin';
+font-weight: 200;
+}
+
+.lorem{
+font-size: 24px;
+color: white;
+font-family: 'Anek Latin';
+}
+
+
+footer{
+display: flex;
+justify-content: space-between;
+align-items: center;
+color: #9B0000;
+padding: 10px 50px;
+border-top: #9B0000 1px solid;
+}
+
+#icons{
+display: flex;
+align-items: center;
+
+}
+
+#icons svg{
+width: 40px;
+fill: #9B0000;
+}
+
+#corpo{
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+#sec_hab{
+width: 100%;
+flex-direction: column;
+padding: 50px 0;
+color: white;
+gap: 50px;
+}
+
+#ttl_hab{
+width: auto;
+font-size: 50px;
+text-decoration: underline 3px solid #9B0000;
+font-family: "Anek Latin";
+}
+
+#corpo_hab{
+width: 80%;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: 200px 200px;
+justify-content: center;
+}
+
+#corpo_hab div{
+background-color: #9B0000;
+width: 100%;
+border-radius: 15px;
+}
+
+form{
+margin: auto;
+width: 70%;
+display: grid;
+gap: 20px;
+}
+
+form input, textarea{
+background-color: #1F1C19;
+min-width: 100%;
+max-width: 100%;
+padding: 20px;
+font-size: 24px;
+}
+
+button{
+border: #9B0000;
+border-style: solid;
+background-color: #9B0000;
+color: rgb(0, 0, 0);
+font-size: larger;
+font-weight: 700;
+width: 400px;
+position: relative;
+left: 550px;
+}
+
+.switch {
+position: relative;
+display: inline-block;
+width: 60px;
+height: 34px;
+}
+
+.switch input {
+opacity: 0;
+width: 0;
+height: 0;
+}
+
+.slider {
+position: absolute;
+cursor: pointer;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background-color: #ccc;
+-webkit-transition: .4s;
+transition: .4s;
+}
+
+.slider:before {
+position: absolute;
+content: "";
+height: 26px;
+width: 26px;
+left: 4px;
+bottom: 4px;
+background-color: white;
+-webkit-transition: .4s;
+transition: .4s;
+}
+
+input:checked + .slider {
+background-color: #f32121;
+}
+
+input:focus + .slider {
+box-shadow: 0 0 1px #f32121;
+}
+
+input:checked + .slider:before {
+-webkit-transform: translateX(26px);
+-ms-transform: translateX(26px);
+transform: translateX(26px);
+}
+
+.slider.round {
+border-radius: 34px;
+}
+
+.slider.round:before {
+border-radius: 50%;
+}
+
+
+.light {--bg-color: #ffebeb;
+        --text-color:var(--bg-color)}
+
+#corpo_projt{
+width: 80%;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: 200px 200px;
+justify-content: center;
+}
+
+#corpo_projt div{
+background-color: #9B0000;
+width: 100%;
+border-radius: 20px;
+}
+
+#sec_projt{
+width: 100%;
+flex-direction: column;
+padding: 50px 0;
+color: white;
+gap: 50px;
+}
+
+#ttl_projt{
+width: auto;
+font-size: 50px;
+text-decoration: underline 3px solid #9B0000;
+font-family: "Anek Latin";
+}
