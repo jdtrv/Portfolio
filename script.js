@@ -1,13 +1,28 @@
-const switchBtn = document.getElementById('switch');
-const mode = document.querySelector('.mode');
+document.addEventListener('DOMContentLoaded', () => {
+    const themeToggle = document.getElementById('botao');
+    const themeIcon = document.getElementById('themeIcon');
+    const body = document.body;
 
-switchBtn.addEventListener('change' , ()=>{
+    // Verificar tema salvo
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        body.classList.add('dark-mode');
+    }
 
-    if(switchBtn.checked){
-        document.body.classList.add('light');
-        mode.innerHTML='light'
-    }else{
-        document.body.classList.remove('light');
-        mode.innerHTML='dark'
-    } 
-})
+    // Alternar tema
+    themeToggle.addEventListener('click', () => {
+        body.classList.toggle('dark-mode');
+
+        if (body.classList.contains('dark-mode')) {
+            themeIcon.className = 'fas fa-sun';
+            localStorage.setItem('theme', 'light');
+        } else {
+            themeIcon.className = 'fas fa-moon';
+           
+            localStorage.setItem('theme', 'dark');
+        }
+    });
+});
+
+
+

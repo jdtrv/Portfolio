@@ -2,11 +2,20 @@
 margin: 0;
 }
 
-:root{ --bg-color: #140000;
-       --text-color: whitesmoke;}
+:root
+{ 
+   --bg-color: #090213;
+   --text-color: #5f048a;
+}
+
+.dark-mode{
+        
+--bg-color: #140000;
+--text-color: #9B0000;
+}
 
 body {
-background-color: #140000;
+background-color: var(--bg-color);
 color: var(--text-color);
 }
 
@@ -14,10 +23,10 @@ header {
 display: flex;
 align-items: center;
 justify-content: space-between;
-color: #9B0000;
+color: var(--text-color);
 font-size: 45px;
 padding: 10px;
-border-bottom:  #9B0000 1px solid;
+border-bottom:  var(--text-color) 1px solid;
 }
 
 header>a{
@@ -46,7 +55,7 @@ color: #9B0000;
 font-size: 25px;
 display: flex;
 padding: 0;
-margin: 0px 30px;
+margin-right: 20px 
 }
 
 #header2{
@@ -60,7 +69,7 @@ padding-right: 50px;
 
 a {
 text-decoration: none;
-color: #9B0000;
+color: var(--text-color);
 }
 
 #header3 {display: flex;
@@ -86,7 +95,7 @@ gap: 40px;
 #curriculo svg{
 width: 30px;
 height: 30px;
-fill: #9B0000;
+fill: var(--text-color);;
 }
 
 section{
@@ -116,7 +125,7 @@ height: 500px;
 .Ola{
 font-size: 100px;
 color: white;
-border-bottom: #9B0000 2px solid;
+border-bottom: var(--text-color) 2px solid;
 font-family: 'Anek Latin';
 font-weight: 200;
 }
@@ -132,9 +141,9 @@ footer{
 display: flex;
 justify-content: space-between;
 align-items: center;
-color: #9B0000;
+color: var(--text-color);
 padding: 10px 50px;
-border-top: #9B0000 1px solid;
+border-top: var(--text-color) 1px solid;
 }
 
 #icons{
@@ -145,7 +154,7 @@ align-items: center;
 
 #icons svg{
 width: 40px;
-fill: #9B0000;
+fill: var(--text-color);
 }
 
 #corpo{
@@ -166,7 +175,7 @@ gap: 50px;
 #ttl_hab{
 width: auto;
 font-size: 50px;
-text-decoration: underline 3px solid #9B0000;
+text-decoration: underline 3px solid var(--text-color);
 font-family: "Anek Latin";
 }
 
@@ -180,7 +189,7 @@ justify-content: center;
 }
 
 #corpo_hab div{
-background-color: #9B0000;
+background-color: var(--text-color);
 width: 100%;
 border-radius: 15px;
 }
@@ -201,15 +210,17 @@ font-size: 24px;
 }
 
 button{
-border: #9B0000;
+border: var(--text-color);
 border-style: solid;
-background-color: #9B0000;
+background-color: var(--text-color);
 color: rgb(0, 0, 0);
 font-size: larger;
 font-weight: 700;
 width: 400px;
-position: relative;
-left: 550px;
+margin: auto;
+cursor: pointer;
+padding: 20px 0;
+border-radius: 10px;
 }
 
 .switch {
@@ -232,7 +243,7 @@ top: 0;
 left: 0;
 right: 0;
 bottom: 0;
-background-color: #ccc;
+background-color: #f32121;
 -webkit-transition: .4s;
 transition: .4s;
 }
@@ -244,17 +255,17 @@ height: 26px;
 width: 26px;
 left: 4px;
 bottom: 4px;
-background-color: white;
+background-color: rgb(255, 255, 255);
 -webkit-transition: .4s;
 transition: .4s;
 }
 
 input:checked + .slider {
-background-color: #f32121;
+background-color: #5f048a;
 }
 
 input:focus + .slider {
-box-shadow: 0 0 1px #f32121;
+box-shadow: 0 0 1px #5f048a;
 }
 
 input:checked + .slider:before {
@@ -285,7 +296,7 @@ justify-content: center;
 }
 
 #corpo_projt div{
-background-color: #9B0000;
+background-color: var(--text-color);
 width: 100%;
 border-radius: 20px;
 }
@@ -301,6 +312,7 @@ gap: 50px;
 #ttl_projt{
 width: auto;
 font-size: 50px;
-text-decoration: underline 3px solid #9B0000;
+text-decoration: underline 3px solid var(--text-color);
 font-family: "Anek Latin";
 }
+
